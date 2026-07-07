@@ -1,0 +1,29 @@
+{
+    "nonRenewingSubscriptions" : [],
+    "products" : [
+      {
+        "displayPrice" : "4.99",
+        "familyShareable" : false,
+        "internalID" : "com.shimondeitel.quiltinglog.pro",
+        "localizations" : [
+          {
+            "description" : "Fabric Yardage Calculator",
+            "displayName" : "Quilt Block - Quilting Log Pro",
+            "locale" : "en_US"
+          }
+        ],
+        "productID" : "com.shimondeitel.quiltinglog.pro",
+        "referenceName" : "Quilt Block - Quilting Log Pro",
+        "type" : "NonConsumable"
+      }
+    ],
+    "settings" : {
+      "_locale" : "en_US",
+      "_storefront" : "USA"
+    },
+    "subscriptionGroups" : [],
+    "version" : {
+      "major" : 3,
+      "minor" : 0
+    }
+}
